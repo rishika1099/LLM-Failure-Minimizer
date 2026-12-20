@@ -1,3 +1,5 @@
+> **Archived.** This project is now part of [LLM-Routing-Guards-And-Calibration-Pipeline](https://github.com/rishika1099/LLM-Routing-Guards-And-Calibration-Pipeline), where it is developed further. Its code, results and history are in [`sources/LLM-Failure-Minimizer`](https://github.com/rishika1099/LLM-Routing-Guards-And-Calibration-Pipeline/tree/main/sources/LLM-Failure-Minimizer).
+
 # LLM Failure Minimizer
 
 > **These results are REAL.** Measured 2026-08-05 22:53 via live API calls against
